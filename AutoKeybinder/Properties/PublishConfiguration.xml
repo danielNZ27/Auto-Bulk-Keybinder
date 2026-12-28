@@ -1,0 +1,33 @@
+<Publish>
+<ModId Value="174998" />
+<DisplayName Value="Auto/Bulk Keybinder" />
+<ShortDescription Value="Find mod shortcuts, fill empty keybinds and resolve conflicts in bulk. Review each suggestion or apply fixes from the main menu." />
+<LongDescription>Which mod is using **Alt + E**? Open **Options → Auto/Bulk Keybinder → All shortcuts** and search for the key combination. You can also search by mod or action, filter by device, and see which shortcuts are missing or in conflict.
+
+## Fix several shortcuts at once
+
+Open **Auto-bind** to see suggested keyboard shortcuts grouped by mod. Each action shows its current key on the left and the proposed key on the right.
+
+- Select a proposal and press the combination you want, or clear it to skip that action.
+- Choose **Apply changes** to save the ready shortcuts. Flagged rows stay pending so you can review them separately.
+- Use **Undo last batch** during the same session to restore the previous keys. Shortcuts you edited afterward stay as you set them.
+
+**Lock custom bindings** is on by default. It protects your changes, including shortcuts you deliberately cleared. Automatic fixes also leave the game's built-in shortcuts alone.
+
+## Review or fix from the main menu
+
+When shortcuts are unbound or in conflict, choose **Review shortcuts** to see the affected actions, or **Auto-fix all shortcuts** to apply eligible fixes immediately. You can also enable **Auto-bind on startup** to run your chosen rules each time the game starts.
+
+## Compatibility
+
+Auto/Bulk Keybinder works with visible shortcuts that mods register through the standard Cities: Skylines II settings system. Automatic fixes cover keyboard shortcuts. You can edit supported mouse and gamepad bindings in **All shortcuts**, where changes take effect immediately.
+
+Mods that handle input privately may be missing from the list. Saved shortcuts stay in the original mods' settings if you remove Auto/Bulk Keybinder.</LongDescription>
+<Thumbnail Value="Properties/Images/Thumbnail.jpeg" />
+<Screenshot Value="Properties/Images/Image1.png" />
+<Screenshot Value="Properties/Images/Image2.png" />
+<ModVersion Value="1.1" />
+<GameVersion Value="1.7.0*" />
+<ChangeLog Value="The source code, build instructions and issue tracker are now available on GitHub. Shortcut behavior is unchanged." />
+<ExternalLink Type="github" Url="https://github.com/danielNZ27/Auto-Bulk-Keybinder" />
+</Publish>
